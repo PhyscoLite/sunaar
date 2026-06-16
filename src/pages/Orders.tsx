@@ -4,9 +4,8 @@ import { Search, Plus, Filter, AlertTriangle, CheckCircle, Package, Truck, Eye, 
 import { AddPaymentModal } from '../components/AddPaymentModal';
 
 export function Orders() {
-  const { orders, customers, setView, setSelectedCustomerId, updateOrderStatus } = useApp();
+  const { orders, customers, setView, setSelectedCustomerId, updateOrderStatus, setSelectedOrderId } = useApp();
   const [searchTerm, setSearchTerm] = useState('');
-  const [selectedOrderId, setSelectedOrderId] = useState<string | null>(null);
   const [isPaymentModalOpen, setIsPaymentModalOpen] = useState(false);
   const [paymentOrderRef, setPaymentOrderRef] = useState<{orderId: string, customerId: string, remainingDue: number} | null>(null);
 

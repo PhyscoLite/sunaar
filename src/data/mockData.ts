@@ -15,8 +15,8 @@ export const generateMockData = () => {
     const payments: Payment[] = [];
     const timeline: TimelineEvent[] = [];
 
-    // Generate 50 Customers
-    for (let i = 0; i < 50; i++) {
+    // Generate 10 Customers
+    for (let i = 0; i < 10; i++) {
         customers.push({
             id: `cust-${i + 1}`,
             fullName: `${firstNames[Math.floor(Math.random() * firstNames.length)]} ${lastNames[Math.floor(Math.random() * lastNames.length)]}`,
@@ -32,8 +32,8 @@ export const generateMockData = () => {
     const goldPurities = ['18K', '22K', '24K'];
     const statuses: Order['status'][] = ['New', 'Confirmed', 'In Production', 'With Karigar', 'Ready', 'Delivered', 'Delayed'];
 
-    // Generate 100 Orders
-    for (let i = 0; i < 100; i++) {
+    // Generate 10 Orders
+    for (let i = 0; i < 10; i++) {
         const customer = customers[Math.floor(Math.random() * customers.length)];
         const orderDate = randomDate(new Date(customer.createdAt), new Date());
         
