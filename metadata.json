@@ -1,0 +1,6 @@
+{
+  "name": "Jewellery Store SaaS",
+  "description": "Customer and order management system for local jewelry shops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
